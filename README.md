@@ -1,63 +1,106 @@
-LingoX – AI Language Translation Tool
+🌍 LingoX – AI Language Translation Tool
 
-LingoX is an AI-powered language translation web application built using Python, Flask, and Google Gemini AI.
+An AI-powered multilingual language translation web application built using Python, Flask, and Google Gemini API.
 
-Features
+LingoX helps users translate text between multiple languages through a simple, user-friendly interface. It also supports automatic language detection to make translation easier and faster.
 
-* Translate text between multiple languages.
-* Automatic source-language detection.
-* Copy translated text.
-* Text-to-speech support.
-* Translation history.
-* Simple and user-friendly interface.
+✨ Features
 
-Technologies Used
+* 🌐 Multilingual text translation
+* 🔍 Automatic source language detection
+* 🎯 Selectable target languages
+* ⚡ AI-powered translation using Google Gemini
+* 🖥️ Simple and responsive web interface
+* 🛡️ Input validation and error handling
+* 🔐 Secure API key management using environment variables
+
+🛠️ Technologies Used
 
 * Python
 * Flask
+* Google Gemini API
+* Google GenAI SDK
 * HTML
 * CSS
 * JavaScript
-* Google Gemini API
+* python-dotenv
 
-Installation
+📂 Project Structure
 
-1. Clone this repository:
+CodeAlpha_Language_Translation_Tool/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── static/
+│   ├── style.css
+│   └── script.js
+│
+└── templates/
+    └── index.html
+
+⚙️ Installation and Setup
+
+1. Clone the repository
 
 git clone YOUR_GITHUB_REPOSITORY_URL
 
-2. Open the project folder:
+2. Open the project folder
 
-cd LingoX
+cd CodeAlpha_Language_Translation_Tool
 
-3. Create and activate a virtual environment:
+3. Create a virtual environment
 
 python -m venv .venv
 
-    Windows PowerShell:
+4. Activate the virtual environment
 
-.venv\Scripts\Activate.ps1
+Windows CMD:
 
-4. Install dependencies:
+.venv\Scripts\activate
+
+5. Install dependencies
 
 pip install -r requirements.txt
 
-5. Create a .env file and add your Gemini API key:
+6. Configure the API key
+
+Create a .env file in the project root directory.
+
+Add:
 
 GEMINI_API_KEY=your_api_key_here
 
-6. Run the application:
+Replace the placeholder with your own Google Gemini API key.
+
+Important: Never upload your .env file or API key to GitHub.
+
+7. Run the application
 
 python app.py
 
-7. Open http://127.0.0.1:5000 in your browser.
+Open the local URL displayed in your terminal in your web browser.
 
-Security
+🔑 API Configuration
 
-Keep your API key private. Never commit your .env file.
+This project uses the Google Gemini API for AI-powered translation.
 
-Project
+You need a valid Gemini API key to use the translation functionality.
 
-Developed by: Manikantha Revankar
+🎯 Project Objective
+
+The objective of LingoX is to make multilingual communication easier by providing an accessible and AI-powered translation platform.
+
+👨‍💻 Developed By
+
+Manikantha Revankar
+
 Project: LingoX – AI Language Translation Tool
-Internship: CodeAlpha
+
+Developed as part of the CodeAlpha Internship.
+
+📜 License
+
+This project is created for educational and internship purposes.
